@@ -1,0 +1,41 @@
+# Data files
+[dD][aA][tT][aA]/
+*.4DD
+*.4DIndx
+*.4DIndy
+*.Match
+*.journal
+
+# Never ignore forms, whatever their name
+!Project/Sources/Forms/*/
+
+# Derived data
+Project/DerivedData/
+
+# Build output
+/Build/
+
+# Logs
+Logs/
+
+# User preferences
+userPreferences.*/
+
+# Trash
+Project/Trash/
+
+# Backups
+*.4BK
+backupHistory.json
+
+# Components fetched by the dependency manager
+/Components/
+
+# Miscellaneous
+*__Orphan__*
+*symbols.txt
+
+# System files
+.DS_Store
+ehthumbs.db
+Thumbs.db
